@@ -1,0 +1,6 @@
+{
+  "name": "Finglish",
+  "description": "RTL Persian app that converts Persian or any language text into natural Finglish using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

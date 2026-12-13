@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Finglish</string>
+    <string name="header_title">فینگلیش</string>
+    <string name="input_placeholder">متن خود را بنویسید یا پیست کنید…</string>
+    <string name="output_placeholder">Finglish…</string>
+    <string name="action_convert">تبدیل به فینگلیش</string>
+    <string name="action_converting">در حال تبدیل…</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="snackbar_copied">کپی شد</string>
+    <string name="snackbar_pasted">چسبانده شد</string>
+    <string name="snackbar_clipboard_empty">کلیپ‌بورد خالی است</string>
+    <string name="error_empty_input">لطفاً متنی وارد کنید.</string>
+    <string name="error_empty_response">پاسخی دریافت نشد. دوباره تلاش کنید.</string>
+    <string name="error_timeout">زمان انتظار به پایان رسید. دوباره تلاش کنید.</string>
+    <string name="error_generic_prefix">خطا: </string>
+    <string name="cd_paste_button">چسباندن متن از کلیپ‌بورد</string>
+    <string name="cd_copy_output_button">کپی کردن متن فینگلیش</string>
+    <string name="cd_clear_all_button">پاک کردن متن‌ها</string>
+    <string name="cd_retry_button">تلاش مجدد</string>
+</resources>
